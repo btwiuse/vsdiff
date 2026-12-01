@@ -1,4 +1,4 @@
-File,codigo_web_1.100.0.26254.txt,vscode_web_1.140.0-exploration.txt,vscode_web_1.148.0.txt,vscode_web_1.149.0-insider.txt
+File,codigo_web_1.100.0.26254.txt,vscode_web_1.140.0-exploration.txt,vscode_web_1.148.0.txt,vscode_web_1.150.0-insider.txt
 LICENSE,,Y,Y,Y
 code-192.png,,Y,Y,Y
 code-512.png,,Y,Y,Y
@@ -2737,6 +2737,9 @@ out/media/loading-hc.svg,,Y,Y,Y
 out/media/loading.svg,,Y,Y,Y
 out/media/microsoft-dark.svg,,Y,Y,Y
 out/media/microsoft-light.svg,,Y,Y,Y
+out/media/model-provider-claude.svg,,,,Y
+out/media/model-provider-gemini.svg,,,,Y
+out/media/model-provider-microsoft.svg,,,,Y
 out/media/opacity-background.png,,Y,Y,Y
 out/media/sessions-icon.svg,,,,Y
 out/media/sessions-logo-dark.svg,,Y,Y,Y

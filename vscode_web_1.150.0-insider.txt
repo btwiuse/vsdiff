@@ -1945,6 +1945,9 @@ out/media/loading-hc.svg
 out/media/loading.svg
 out/media/microsoft-dark.svg
 out/media/microsoft-light.svg
+out/media/model-provider-claude.svg
+out/media/model-provider-gemini.svg
+out/media/model-provider-microsoft.svg
 out/media/opacity-background.png
 out/media/sessions-icon.svg
 out/media/sessions-logo-dark.svg
