@@ -3706,8 +3706,11 @@ node_modules/vscode-regexpp/index.mjs
 node_modules/vscode-regexpp/index.mjs.map
 node_modules/vscode-regexpp/package.json
 node_modules/vscode-textmate/LICENSE.md
+node_modules/vscode-textmate/ThirdPartyNotices.txt
 node_modules/vscode-textmate/package.json
 node_modules/vscode-textmate/release/main.js
+node_modules/vscode-textmate/release/wasm/main.js
+node_modules/vscode-textmate/release/wasm/vscode-textmate.wasm
 node_modules/vsda/build/Release/vsda.node
 node_modules/vsda/index.d.ts
 node_modules/vsda/index.js

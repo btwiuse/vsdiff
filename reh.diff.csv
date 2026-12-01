@@ -4727,8 +4727,11 @@ node_modules/vscode-regexpp/index.mjs,,Y,Y,Y,Y
 node_modules/vscode-regexpp/index.mjs.map,,Y,Y,Y,Y
 node_modules/vscode-regexpp/package.json,,Y,Y,Y,Y
 node_modules/vscode-textmate/LICENSE.md,,Y,Y,Y,Y
+node_modules/vscode-textmate/ThirdPartyNotices.txt,,,,Y,
 node_modules/vscode-textmate/package.json,,Y,Y,Y,Y
 node_modules/vscode-textmate/release/main.js,,Y,Y,Y,Y
+node_modules/vscode-textmate/release/wasm/main.js,,,,Y,
+node_modules/vscode-textmate/release/wasm/vscode-textmate.wasm,,,,Y,
 node_modules/vsda/build/Release/vsda.node,,Y,Y,Y,
 node_modules/vsda/index.d.ts,,Y,Y,Y,
 node_modules/vsda/index.js,,Y,Y,Y,
