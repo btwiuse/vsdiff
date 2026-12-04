@@ -4,12 +4,17 @@ code-192.png,,Y,Y,Y
 code-512.png,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/LICENSE.txt,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/dist/extension.js,,,Y,Y
+extensions/TypeScriptTeam.jsts-chat-features/docs/non-core-skills-telemetry.md,,,,Y
 extensions/TypeScriptTeam.jsts-chat-features/docs/project-setup-telemetry.md,,,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/docs/typescript-update-telemetry.md,,,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/logo.png,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/package.json,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/readme.md,,Y,Y,Y
+extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-build-references/SKILL.md,,,,Y
+extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-publish-types/SKILL.md,,,,Y
+extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-publish-types/consumer-check.md,,,,Y
 extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-setup/SKILL.md,,Y,Y,Y
+extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-strict/SKILL.md,,,,Y
 extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-update/4to5.md,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-update/5to6.md,,Y,Y,Y
 extensions/TypeScriptTeam.jsts-chat-features/skills/typescript-update/6to7.md,,Y,Y,Y
