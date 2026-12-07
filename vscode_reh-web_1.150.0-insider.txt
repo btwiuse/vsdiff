@@ -1888,7 +1888,6 @@ node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/canvas.d.ts
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/cliVersion.d.ts
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/client.d.ts
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/copilotRequestHandler.d.ts
-node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/decisions.d.ts
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/agent-author.md
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/examples.md
 node_modules/@microsoft/copilot-sdk-linux-x64/copilot-sdk/docs/extensions.md
@@ -1984,6 +1983,7 @@ node_modules/@microsoft/copilot-sdk-linux-x64/ripgrep/bin/linux-x64/rg
 node_modules/@microsoft/copilot-sdk-linux-x64/schemas/api.schema.json
 node_modules/@microsoft/copilot-sdk-linux-x64/schemas/extension-manifest.schema.json
 node_modules/@microsoft/copilot-sdk-linux-x64/schemas/lifecycle-diagnostics.schema.json
+node_modules/@microsoft/copilot-sdk-linux-x64/schemas/runtime-contracts.schema.json
 node_modules/@microsoft/copilot-sdk-linux-x64/schemas/session-events.schema.json
 node_modules/@microsoft/copilot-sdk-linux-x64/tgrep/bin/linux-x64/tgrep
 node_modules/@microsoft/copilot-sdk/dist/canvas.js
@@ -1991,7 +1991,6 @@ node_modules/@microsoft/copilot-sdk/dist/cjs/canvas.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/cliVersion.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/client.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/copilotRequestHandler.js
-node_modules/@microsoft/copilot-sdk/dist/cjs/decisions.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/entra.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/extension.js
 node_modules/@microsoft/copilot-sdk/dist/cjs/ffiRuntimeHost.js
@@ -2023,7 +2022,6 @@ node_modules/@microsoft/copilot-sdk/dist/cjs/workflow.js
 node_modules/@microsoft/copilot-sdk/dist/cliVersion.js
 node_modules/@microsoft/copilot-sdk/dist/client.js
 node_modules/@microsoft/copilot-sdk/dist/copilotRequestHandler.js
-node_modules/@microsoft/copilot-sdk/dist/decisions.js
 node_modules/@microsoft/copilot-sdk/dist/entra.js
 node_modules/@microsoft/copilot-sdk/dist/extension-manifest.schema.json
 node_modules/@microsoft/copilot-sdk/dist/extension.js
