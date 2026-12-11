@@ -344,9 +344,10 @@ extensions/markdown-language-features/markdown-editor-out/chunk-LK6KML2S.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-MNHOAW4R.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-NLCJ5AKJ.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js,,Y,Y,Y
-extensions/markdown-language-features/markdown-editor-out/chunk-PRDPKZX2.js,,,Y,Y
+extensions/markdown-language-features/markdown-editor-out/chunk-PRDPKZX2.js,,,Y,
 extensions/markdown-language-features/markdown-editor-out/chunk-R7CM4BQN.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-RBL2QVA3.js,,Y,,
+extensions/markdown-language-features/markdown-editor-out/chunk-SKDIFDPN.js,,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-SNGMH3JW.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-TGD3YKTU.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-TGYBLZFN.js,,Y,,
@@ -416,7 +417,8 @@ extensions/markdown-language-features/markdown-editor-out/treemap-WGGIJYW6-NFXJP
 extensions/markdown-language-features/markdown-editor-out/vennDiagram-4TSXK5OY-PNMXQJF6.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/wardley-WFR3VGLG-MQ6DEZYA.js,,Y,,
 extensions/markdown-language-features/markdown-editor-out/wardleyDiagram-VM6X3IG4-46KJTB57.js,,Y,,
-extensions/markdown-language-features/markdown-editor-out/web-editors-J7ITH7L6.js,,,Y,Y
+extensions/markdown-language-features/markdown-editor-out/web-editors-CRPQOPPC.js,,,,Y
+extensions/markdown-language-features/markdown-editor-out/web-editors-J7ITH7L6.js,,,Y,
 extensions/markdown-language-features/markdown-editor-out/xychartDiagram-S5SC5T6Z-NSN5W7VL.js,,Y,,
 extensions/markdown-language-features/markdown-editor-src/clipboardMedia.ts,,,Y,Y
 extensions/markdown-language-features/markdown-editor-src/codeBlockEditorTheme.ts,,,Y,Y

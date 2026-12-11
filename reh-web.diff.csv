@@ -536,9 +536,10 @@ extensions/markdown-language-features/markdown-editor-out/chunk-MIQRJRCS.js,,,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-MNHOAW4R.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-NLCJ5AKJ.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js,,Y,Y,Y,Y
-extensions/markdown-language-features/markdown-editor-out/chunk-PRDPKZX2.js,,,Y,Y,
+extensions/markdown-language-features/markdown-editor-out/chunk-PRDPKZX2.js,,,Y,,
 extensions/markdown-language-features/markdown-editor-out/chunk-R7CM4BQN.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-RBL2QVA3.js,,Y,,,
+extensions/markdown-language-features/markdown-editor-out/chunk-SKDIFDPN.js,,,,Y,
 extensions/markdown-language-features/markdown-editor-out/chunk-SNGMH3JW.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-TGD3YKTU.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-TGYBLZFN.js,,Y,,,
@@ -648,7 +649,8 @@ extensions/markdown-language-features/markdown-editor-out/vennDiagram-4TSXK5OY-P
 extensions/markdown-language-features/markdown-editor-out/wardley-WFR3VGLG-MQ6DEZYA.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/wardleyDiagram-VM6X3IG4-46KJTB57.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/wardleyDiagram-VM6X3IG4-ETFGHXUH.js,,,,,Y
-extensions/markdown-language-features/markdown-editor-out/web-editors-J7ITH7L6.js,,,Y,Y,
+extensions/markdown-language-features/markdown-editor-out/web-editors-CRPQOPPC.js,,,,Y,
+extensions/markdown-language-features/markdown-editor-out/web-editors-J7ITH7L6.js,,,Y,,
 extensions/markdown-language-features/markdown-editor-out/web-editors-OF2AUZY5.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-out/xychartDiagram-S5SC5T6Z-NSN5W7VL.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/xychartDiagram-S5SC5T6Z-U2WWC4EI.js,,,,,Y
@@ -5662,6 +5664,8 @@ out/vs/platform/accessibilitySignal/browser/media/voiceRecordingStopped.mp3,,Y,Y
 out/vs/platform/accessibilitySignal/browser/media/warning.mp3,,Y,Y,Y,Y
 out/vs/platform/agentHost/browser/agentHostCryptoModule.js,,,Y,Y,
 out/vs/platform/agentHost/node/agentHostMain.js,,Y,Y,Y,Y
+out/vs/platform/agentHost/node/containerWrapper/containerWrapper.sh,,,,Y,
+out/vs/platform/agentHost/node/containerWrapper/containerWrapperMain.js,,,,Y,
 out/vs/platform/agentHost/node/diffWorkerMain.js,,Y,Y,Y,Y
 out/vs/platform/files/node/watcher/watcherMain.js,,Y,Y,Y,Y
 out/vs/platform/terminal/node/ptyHostMain.js,,Y,Y,Y,Y
