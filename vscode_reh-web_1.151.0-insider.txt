@@ -710,6 +710,7 @@ extensions/ms-vscode.js-debug/src/chromehash_bg.wasm
 extensions/ms-vscode.js-debug/src/diagnosticTool.css
 extensions/ms-vscode.js-debug/src/diagnosticTool.js
 extensions/ms-vscode.js-debug/src/extension.js
+extensions/ms-vscode.js-debug/src/fsWorker.js
 extensions/ms-vscode.js-debug/src/hash.js
 extensions/ms-vscode.js-debug/src/renameWorker.js
 extensions/ms-vscode.js-debug/src/targets/node/terminateProcess.sh
