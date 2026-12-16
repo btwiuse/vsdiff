@@ -413,6 +413,7 @@ extensions/mermaid-markdown-features/webview-out/chunk-CZU74NJD.js
 extensions/mermaid-markdown-features/webview-out/chunk-DJLPJNYY.js
 extensions/mermaid-markdown-features/webview-out/chunk-DNX5MYPV.js
 extensions/mermaid-markdown-features/webview-out/chunk-DPTJHW7Q.js
+extensions/mermaid-markdown-features/webview-out/chunk-DTQSAS6C.js
 extensions/mermaid-markdown-features/webview-out/chunk-GF4TOPUK.js
 extensions/mermaid-markdown-features/webview-out/chunk-IMK6TO7L.js
 extensions/mermaid-markdown-features/webview-out/chunk-JSHWCPFJ.js
@@ -423,10 +424,9 @@ extensions/mermaid-markdown-features/webview-out/chunk-LT6LXKCR.js
 extensions/mermaid-markdown-features/webview-out/chunk-MPR575IN.js
 extensions/mermaid-markdown-features/webview-out/chunk-O656ZI37.js
 extensions/mermaid-markdown-features/webview-out/chunk-OFU4HNT2.js
+extensions/mermaid-markdown-features/webview-out/chunk-OLM42MCT.js
 extensions/mermaid-markdown-features/webview-out/chunk-PDH25ALM.js
-extensions/mermaid-markdown-features/webview-out/chunk-PEZP4AKK.js
 extensions/mermaid-markdown-features/webview-out/chunk-PHIRMXKP.js
-extensions/mermaid-markdown-features/webview-out/chunk-QKPZGG67.js
 extensions/mermaid-markdown-features/webview-out/chunk-QXNYMLWD.js
 extensions/mermaid-markdown-features/webview-out/chunk-QYAXYFNI.js
 extensions/mermaid-markdown-features/webview-out/chunk-QYTM6GY3.js
@@ -1276,9 +1276,9 @@ node_modules/@microsoft/dynamicproto-js/tools/rollup/esm/removedynamic.js
 node_modules/@microsoft/dynamicproto-js/tools/rollup/node/removedynamic.js
 node_modules/@vscode/diff/dist/api.js
 node_modules/@vscode/diff/dist/core.js
-node_modules/@vscode/diff/dist/diff_wasm_bg-BgAU1QUJ.wasm
-node_modules/@vscode/diff/dist/flatDiffResult.js
+node_modules/@vscode/diff/dist/diff_wasm_bg-DMfe84Do.wasm
 node_modules/@vscode/diff/dist/index.js
+node_modules/@vscode/diff/dist/wasmDiff.js
 node_modules/@vscode/diff/dist/worker.js
 node_modules/@vscode/iconv-lite-umd/lib/iconv-lite-umd.js
 node_modules/@vscode/tree-sitter-wasm/wasm/tree-sitter-bash.wasm
