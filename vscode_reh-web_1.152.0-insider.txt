@@ -438,12 +438,12 @@ extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regul
 extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regular-MJMFSK64.woff
 extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regular-VBYJ4NRC.woff2
 extensions/markdown-language-features/markdown-editor-out/_empty-crypto-Bi0tGx5K-VUBOXDDL.js
+extensions/markdown-language-features/markdown-editor-out/chunk-E6EZZDLR.js
 extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js
-extensions/markdown-language-features/markdown-editor-out/chunk-SKDIFDPN.js
 extensions/markdown-language-features/markdown-editor-out/codicon-R6HEZFPR.ttf
 extensions/markdown-language-features/markdown-editor-out/editor.css
 extensions/markdown-language-features/markdown-editor-out/editor.js
-extensions/markdown-language-features/markdown-editor-out/web-editors-CRPQOPPC.js
+extensions/markdown-language-features/markdown-editor-out/web-editors-AJSL6TFH.js
 extensions/markdown-language-features/markdown-editor-src/clipboardMedia.ts
 extensions/markdown-language-features/markdown-editor-src/codeBlockEditorTheme.ts
 extensions/markdown-language-features/markdown-editor-src/completionController.ts
