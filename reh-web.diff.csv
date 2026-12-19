@@ -480,7 +480,8 @@ extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regul
 extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regular-MJMFSK64.woff,,Y,Y,Y,Y
 extensions/markdown-language-features/markdown-editor-out/KaTeX_Typewriter-Regular-VBYJ4NRC.woff2,,Y,Y,Y,Y
 extensions/markdown-language-features/markdown-editor-out/_empty-crypto-Bi0tGx5K-73HA27BC.js,,,,,Y
-extensions/markdown-language-features/markdown-editor-out/_empty-crypto-Bi0tGx5K-VUBOXDDL.js,,,Y,Y,
+extensions/markdown-language-features/markdown-editor-out/_empty-crypto-Bi0tGx5K-T2UP7CRF.js,,,,Y,
+extensions/markdown-language-features/markdown-editor-out/_empty-crypto-Bi0tGx5K-VUBOXDDL.js,,,Y,,
 extensions/markdown-language-features/markdown-editor-out/abnfDiagram-VCTEODGH-AAIYXPPE.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-out/abnfDiagram-VCTEODGH-MFZBS7QV.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/architecture-7GRP2DOG-KMESPJ5A.js,,Y,,,Y
@@ -505,9 +506,9 @@ extensions/markdown-language-features/markdown-editor-out/chunk-BC6FHEEV.js,,,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-CBQW2LLN.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-CCQNES6G.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-CD5RYVNW.js,,Y,,,Y
+extensions/markdown-language-features/markdown-editor-out/chunk-CJDHYBZG.js,,,,Y,
 extensions/markdown-language-features/markdown-editor-out/chunk-CQFFNO72.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-CSFSYUDU.js,,,,,Y
-extensions/markdown-language-features/markdown-editor-out/chunk-E6EZZDLR.js,,,,Y,
 extensions/markdown-language-features/markdown-editor-out/chunk-EIVI6XHZ.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-ES5HVIAH.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-EW2Q7GE5.js,,,,,Y
@@ -536,7 +537,7 @@ extensions/markdown-language-features/markdown-editor-out/chunk-LWO52Q4K.js,,,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-MIQRJRCS.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-MNHOAW4R.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-NLCJ5AKJ.js,,Y,,,
-extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js,,Y,Y,Y,Y
+extensions/markdown-language-features/markdown-editor-out/chunk-OOJM4CTU.js,,Y,Y,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-R7CM4BQN.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/chunk-RBL2QVA3.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/chunk-SKDIFDPN.js,,,Y,,
@@ -649,9 +650,9 @@ extensions/markdown-language-features/markdown-editor-out/vennDiagram-4TSXK5OY-P
 extensions/markdown-language-features/markdown-editor-out/wardley-WFR3VGLG-MQ6DEZYA.js,,Y,,,Y
 extensions/markdown-language-features/markdown-editor-out/wardleyDiagram-VM6X3IG4-46KJTB57.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/wardleyDiagram-VM6X3IG4-ETFGHXUH.js,,,,,Y
-extensions/markdown-language-features/markdown-editor-out/web-editors-AJSL6TFH.js,,,,Y,
 extensions/markdown-language-features/markdown-editor-out/web-editors-CRPQOPPC.js,,,Y,,
 extensions/markdown-language-features/markdown-editor-out/web-editors-OF2AUZY5.js,,,,,Y
+extensions/markdown-language-features/markdown-editor-out/web-editors-WHYCZYJY.js,,,,Y,
 extensions/markdown-language-features/markdown-editor-out/xychartDiagram-S5SC5T6Z-NSN5W7VL.js,,Y,,,
 extensions/markdown-language-features/markdown-editor-out/xychartDiagram-S5SC5T6Z-U2WWC4EI.js,,,,,Y
 extensions/markdown-language-features/markdown-editor-src/clipboardMedia.ts,,,Y,Y,Y
